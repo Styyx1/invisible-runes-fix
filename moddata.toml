@@ -1,9 +1,9 @@
-modname = "PlaceHolder"
-license = "PlaceHolder"
-description = "PlaceHolder"
-modversion = "1.0.0"
+modname = "invisible-runes-fix"
+license = "proprietary"
+description = "prevents random invisble placed runes from exploding"
+modversion = "1.2.0"
 
 [Configs]
-#rex_toml = true
+rex_toml = true
 #use-fui = true
-#use-hook-utils = true
+use-hook-utils = true
